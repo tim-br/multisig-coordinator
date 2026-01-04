@@ -13,6 +13,14 @@ export default function Header() {
 
         <nav className="nav">
           <Link to="/">Home</Link>
+          <a
+            href="https://github.com/tim-br/multisig-coordinator"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="github-link"
+          >
+            GitHub
+          </a>
         </nav>
 
         <div className="wallet-section">

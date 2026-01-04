@@ -17,7 +17,7 @@ A web application for coordinating multi-signature transactions for Gnosis Safe 
 - ✅ Sign proposals with MetaMask (EIP-712)
 - ✅ Automatic status tracking (pending → ready → executed)
 - ✅ Execute transactions when threshold is met
-- ✅ Clean, modern fintech UI
+- ✅ Clean, modern UI
 
 ## Prerequisites
 
