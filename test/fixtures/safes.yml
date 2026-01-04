@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  address: "0x1234567890123456789012345678901234567890"
+  chain_id: 11155111
+  threshold: 2
+
+two:
+  address: "0x0987654321098765432109876543210987654321"
+  chain_id: 11155111
+  threshold: 1
